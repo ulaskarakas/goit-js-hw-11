@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vanilla-app-template/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>goit-js-hw-11</title>
+    <script type="module" crossorigin src="/vanilla-app-template/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/vanilla-app-template/assets/rolldown-runtime-Bh1tDfsg.js">
+    <link rel="modulepreload" crossorigin href="/vanilla-app-template/assets/vendor-mbBFduzi.js">
+    <link rel="stylesheet" crossorigin href="/vanilla-app-template/assets/vendor-Cq1ckM7T.css">
+    <link rel="stylesheet" crossorigin href="/vanilla-app-template/assets/index-BzYioIWc.css">
+  </head>
+  <body>
+    <header>
+      <h1>goit-js-hw-11</h1>
+    </header>
+    <main>
+      <form id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search Images..." />
+        <button type="submit" id="searchButton">Search</button>
+      </form>
+      <p class="loading-message">Loading images, please wait...</p>
+      <div id="gallery"></div>
+    </main>
+    <script>
+      if (typeof global === "undefined") {
+        var global = window;
+      }
+    </script>
+  </body>
+</html>
